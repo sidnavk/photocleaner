@@ -29,20 +29,23 @@
 		15F423AF2F6F662500F7A491 /* PhotoCleanerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhotoCleanerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		709F3076FBED4CEB93A5C6D5 /* Exceptions for "PhotoCleaner" folder in "PhotoCleaner" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 15F423972F6F662300F7A491 /* PhotoCleaner */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		15F4239A2F6F662300F7A491 /* PhotoCleaner */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				709F3076FBED4CEB93A5C6D5 /* Exceptions for "PhotoCleaner" folder in "PhotoCleaner" target */,
+			);
 			path = PhotoCleaner;
-			sourceTree = "<group>";
-		};
-		15F423A82F6F662500F7A491 /* PhotoCleanerTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PhotoCleanerTests;
-			sourceTree = "<group>";
-		};
-		15F423B22F6F662500F7A491 /* PhotoCleanerUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PhotoCleanerUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -76,8 +79,6 @@
 			isa = PBXGroup;
 			children = (
 				15F4239A2F6F662300F7A491 /* PhotoCleaner */,
-				15F423A82F6F662500F7A491 /* PhotoCleanerTests */,
-				15F423B22F6F662500F7A491 /* PhotoCleanerUITests */,
 				15F423992F6F662300F7A491 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +131,6 @@
 			dependencies = (
 				15F423A72F6F662500F7A491 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				15F423A82F6F662500F7A491 /* PhotoCleanerTests */,
-			);
 			name = PhotoCleanerTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +150,6 @@
 			);
 			dependencies = (
 				15F423B12F6F662500F7A491 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				15F423B22F6F662500F7A491 /* PhotoCleanerUITests */,
 			);
 			name = PhotoCleanerUITests;
 			packageProductDependencies = (
@@ -399,7 +394,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 5LA8CYFW9P;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PhotoCleaner/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -431,7 +427,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 5LA8CYFW9P;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PhotoCleaner/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

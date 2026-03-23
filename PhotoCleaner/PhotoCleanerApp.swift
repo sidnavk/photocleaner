@@ -1,17 +1,13 @@
-//
-//  PhotoCleanerApp.swift
-//  PhotoCleaner
-//
-//  Created by Siddharth Naveen on 3/21/26.
-//
-
 import SwiftUI
 
 @main
 struct PhotoCleanerApp: App {
+    @StateObject private var orchestrator = ScanOrchestrator()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environmentObject(orchestrator)
         }
     }
 }
